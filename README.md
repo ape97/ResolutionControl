@@ -36,8 +36,8 @@ Pick an entry and the display switches immediately: More Space, then 2K at 1x, t
 - **Settings**: show, hide, reorder, edit, delete (a second click confirms) and add entries.
 - **Several displays**: picker chips in the header; the list acts on the selected display.
 - **Light on resources**: updates live without polling, no Dock icon.
-- **Update notice** (optional, off by default): once a day the app looks up the latest release on GitHub and shows
-  "Version X available" in the menu, with **Download** (opens the release page) and **Skip**.
+- **Updates with one click** (optional, off by default): once a day the app looks up the latest release on GitHub and
+  shows "Version X available" in the menu. **Install** downloads it, checks it, replaces the app and restarts it.
 
 ## Screenshots
 
@@ -77,8 +77,8 @@ To uninstall, quit it from the menu and move it to the Trash. Resolutions and co
 - Click the menu bar item and pick an entry to switch the selected display.
 - With several displays, choose the display with the chips in the header first.
 - Settings (gear icon): show, hide, reorder, edit, delete and add entries, **Check for Updates** and **Open at Login**. The editor shows a hint about sharpness (pixel-exact, integer or scaled) for the chosen mode.
-- **Updates**: with **Check for Updates** on, a new version appears in the menu. **Download** opens the release page; replace the
-  app in `/Applications` with the new one. Your list and settings stay.
+- **Updates**: with **Check for Updates** on, a new version appears in the menu. **Install** downloads it,
+  replaces the app and restarts it; **Release Notes** shows what changed, **Skip** hides this version. Your list and settings stay.
 - Limits: only modes macOS offers for the display; no custom timings, rotation, HDR presets or color depth. On built-in displays 120 Hz exists only as ProMotion (variable); fixed rates go up to 60 Hz.
 
 ## Build from source
@@ -101,7 +101,7 @@ any app may call for the current user. It reads the list of installed color prof
 folders. Changes are written to macOS the same way System Settings does, so they persist like any other display setting.
 
 Everything stays on your Mac, no telemetry. The only network access is the optional update check (off by default): once a
-day one request to `api.github.com` for the latest release number of this repository. Nothing about you or your Mac is sent.
+day one request to `api.github.com` for the latest release number of this repository. **Install** downloads that release from GitHub. Nothing about you or your Mac is sent.
 The only stored data are your list and settings in the app's user defaults.
 
 ## AI-assisted development
